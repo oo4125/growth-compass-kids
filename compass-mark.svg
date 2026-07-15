@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="成长罗盘图标">
+  <rect width="512" height="512" rx="112" fill="#24584a"/>
+  <circle cx="256" cy="256" r="156" fill="#f5f1de"/>
+  <circle cx="256" cy="256" r="118" fill="none" stroke="#24584a" stroke-width="18"/>
+  <path d="M300 146l-25 99-93 117 30-104 88-112z" fill="#e6a04b"/>
+  <circle cx="256" cy="256" r="18" fill="#24584a"/>
+  <path d="M256 83v35M256 394v35M83 256h35M394 256h35" stroke="#24584a" stroke-width="14" stroke-linecap="round"/>
+</svg>
